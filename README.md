@@ -1,46 +1,58 @@
-🌐 CodeAlpha: Language Translation Tool
+# Language Translation Tool
 
-📋 Project Overview
+Web-based translation dashboard (CodeAlpha AI internship project) translating text across 100+ languages with automatic source-language detection, powered by Deep Translator (Google Translate engine). Live Streamlit app: https://translatorbyshahab.streamlit.app/
 
-This project is part of my **AI Internship at @CodeAlpha**. It is a professional-grade, web-based translation dashboard that allows users to translate text across 100+ languages instantly with a clean UI/UX.
+**▶ Try it:** https://nexoraailabs.netlify.app/demos/translator/
 
+Built by [Shahab Ullah Khattak](https://github.com/shahabk10) · [Nexora AI](https://nexoraailabs.netlify.app/)
 
-✨ Key Features
+## Features
 
-* Real-time Processing**: Fast and reliable translation using the Google Translate engine.
-* Auto-Language Detection**: Automatically identifies the source language of the input text.
-* Professional Dashboard**: Enhanced with custom CSS for a modern, interactive user experience.
-* Intern Metadata Sidebar**: Displays intern name, domain, and system status for a professional look.
-* Copy to Clipboard**: Integrated code-block feature for quick translation copying.
+- 100+ languages, real-time translation
+- Automatic source-language detection
+- Clean dashboard UI with custom CSS
+- Copy-to-clipboard for translated text
 
-Streamlit Link: https://translatorbyshahab.streamlit.app/
+## Tech stack
 
-🛠️ Tech Stack
+- Python 3.10+
+- Streamlit (web UI)
+- See `requirements.txt` for the full dependency list
 
-* Language**: Python 3.13
-* Framework**: Streamlit (Web UI)
-* API**: Deep-Translator (Google API Wrapper)
+## Run locally
 
-
-2. Install dependencies**:
 ```bash
-pip install streamlit deep-translator
+git clone https://github.com/shahabk10/Translator.git
+cd Translator
+python -m venv .venv
+# Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run translator.py
+```
 
+## Project structure
+
+```
+Translator/
+├── translator.py
+├── requirements.txt
+├── src/
+│   └── __init__.py
+├── tests/
+│   └── test_smoke.py
+├── .gitignore
+└── README.md
+```
+
+## Tests
+
+```bash
+pip install pytest
+pytest -q
 ```
 
 
-3. Run the application**:
-```bash
-python -m streamlit run translator.py
 
-``` link: https://translatorbyshahab.streamlit.app/
+## Author
 
-
-
----
-
- 📂 Repository Structure
-
-* translator.py`: The main Python application file.
-* requirements.txt`: List of required Python libraries for deployment.
-* README.md`: Documentation for the project.
+Shahab Ullah Khattak — AI Engineer, Islamabad, Pakistan · [GitHub](https://github.com/shahabk10) · [Nexora AI](https://nexoraailabs.netlify.app/)
